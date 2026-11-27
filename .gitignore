@@ -34,3 +34,9 @@
 # VS Code
 /.vscode
 /train/build
+
+# Cmake
+cmake-*
+
+# CLion
+.idea
